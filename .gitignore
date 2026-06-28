@@ -1,0 +1,17 @@
+# compiled output
+bin/
+*.class
+
+# macOS
+.DS_Store
+
+# Logs
+*.log
+
+# VS Code (settings.json)
+.vscode/*
+!.vscode/settings.json
+
+# Docs
+*.md
+JAVAOOP
